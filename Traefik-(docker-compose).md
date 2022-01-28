@@ -25,7 +25,7 @@ services:
       traefik.http.routers.traefik.middlewares: error-pages-middleware
 
   error-pages:
-    image: tarampampam/error-pages:2.3.0 # Using the latest tag is highly discouraged. Please, use tags in X.Y.Z format
+    image: tarampampam/error-pages:latest # Using the latest tag is highly discouraged. Please, use tags in X.Y.Z format
     environment:
       TEMPLATE_NAME: l7-dark # set the error pages template
     labels:
