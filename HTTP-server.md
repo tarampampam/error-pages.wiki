@@ -23,3 +23,5 @@ To see the help (supported flags, environment variable names) run the following 
 ```bash
 $ docker run --rm tarampampam/error-pages serve --help
 ```
+
+[fasthttp]:https://github.com/valyala/fasthttp
