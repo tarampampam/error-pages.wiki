@@ -16,7 +16,7 @@ For the integration with [ingress-nginx](https://kubernetes.github.io/ingress-ng
 
 Environment variable `TEMPLATE_NAME` should be used for the theme switching (supported templates are described in the project readme file).
 
-> 💡 **Cheat**: you can use `random` (to use the randomized theme on server start) or `i-said-random` (to use the randomized template on **each request**) or `random-daily` (change themes in random order once a day)
+> 💡 **Cheat**: you can use `random` (to use the randomized theme on server start) or `i-said-random` (to use the randomized template on **each request**) or `random-daily`/`random-hourly` (change themes in random order once a day/hourly)
 
 To see the help (supported flags, environment variable names) run the following command:
 
