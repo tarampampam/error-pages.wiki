@@ -12,7 +12,7 @@ And open [`http://127.0.0.1:8080/404.html`](http://127.0.0.1:8080/404.html) in y
 
 Additionally, the server respects the `Content-Type` HTTP header (and `X-Format`) value and responds with the corresponding format instead of the HTML-formatted response only. The `xml` and `json` content types (formats) are allowed at this moment, and its format can be fully customized using a configuration file!
 
-For the integration with [ingress-nginx](https://kubernetes.github.io/ingress-nginx/) you can start the server with the flag `--show-details` (environment variable `SHOW_DETAILS=true`) - in this case, the error pages (`json`, `xml` responses too) will contain additional information that passed from the upstream reverse proxy!
+For the integration with [ingress-nginx](https://kubernetes.github.io/ingress-nginx/) (or debugging purposes) you can start the server with the flag `--show-details` (environment variable `SHOW_DETAILS=true`) - in this case, the error pages (`json`, `xml` responses too) will contain additional information that passed from the upstream reverse proxy!
 
 Environment variable `TEMPLATE_NAME` should be used for the theme switching (supported templates are described in the project readme file).
 
