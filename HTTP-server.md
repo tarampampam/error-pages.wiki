@@ -18,7 +18,7 @@ Environment variable `TEMPLATE_NAME` should be used for the theme switching (sup
 
 > 💡 **Cheat**: you can use `random` (to use the randomized theme on server start) or `i-said-random` (to use the randomized template on **each request**) or `random-daily`/`random-hourly` (change themes in random order once a day/hourly)
 
-If you want to proxy some HTTP headers from the requests to the responses (for example, for usage [with a Transmission](https://github.com/tarampampam/error-pages/issues/65)) you can use `--proxy-headers` flag or environment variable `PROXY_HTTP_HEADERS` (headers list should be comma-separated).
+If you want to proxy some HTTP headers from the requests to the responses you can use `--proxy-headers` flag or environment variable `PROXY_HTTP_HEADERS` (headers list should be comma-separated).
 
 To see the help (supported flags, environment variable names) run the following command:
 
