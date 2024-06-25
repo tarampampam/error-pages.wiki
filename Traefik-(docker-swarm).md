@@ -18,7 +18,7 @@ services:
         traefik.enable: true
         traefik.docker.network: traefik-public
         # use as "fallback" for any non-registered services (with priority below normal)
-        traefik.http.routers.error-pages-router.rule: HostRegexp(`{host:.+}`)
+        traefik.http.routers.error-pages-router.rule: HostRegexp(`.+`)
         traefik.http.routers.error-pages-router.priority: 10
         # should say that all of your services work on https
         traefik.http.routers.error-pages-router.tls: 'true'
